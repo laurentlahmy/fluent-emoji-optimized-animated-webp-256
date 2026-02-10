@@ -1,5 +1,5 @@
 {
-	"name": "mega-emoji-table",
+	"name": "fluent-emoji-optimized-animated-webp-256",
 	"version": "0.0.0",
 	"description": "",
 	"keywords": [
@@ -7,13 +7,13 @@
 		"fluent",
 		"animated"
 	],
-	"homepage": "https://github.com/laurentlahmy/mega-emoji-table#readme",
+	"homepage": "https://github.com/laurentlahmy/fluent-emoji-optimized-animated-webp-256#readme",
 	"bugs": {
-		"url": "https://github.com/laurentlahmy/mega-emoji-table/issues"
+		"url": "https://github.com/laurentlahmy/fluent-emoji-optimized-animated-webp-256/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/laurentlahmy/mega-emoji-table.git"
+		"url": "git+https://github.com/laurentlahmy/fluent-emoji-optimized-animated-webp-256.git"
 	},
 	"license": "ISC",
 	"author": "Laurent LAHMY",
